@@ -40,3 +40,9 @@ Use Python 3.11+ from the repository root.
 ## Author
 
 Romina Shokouhyniaky
+
+## Copyright
+
+Copyright © 2026 Romina Shokouhyniaky. All rights reserved.
+
+[Scope and third-party materials](COPYRIGHT.md)
